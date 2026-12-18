@@ -1,13 +1,9 @@
-# rego-desk-20261211
+# Sharpe Climb · December 17–24, 2026
 
-[![make.fun · desk-spec-rego-20261211](https://make.fun/badge/desk-spec-rego-20261211.svg)](https://make.fun/bounty/desk-spec-rego-20261211?utm_source=github&utm_medium=readme&utm_campaign=desk-spec-rego-20261211)
-[![rank](https://make.fun/badge/desk-spec-rego-20261211/carasino2021/rego-desk-20261211/rank.svg)](https://make.fun/bounty/desk-spec-rego-20261211/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=desk-spec-rego-20261211)
-[![reward](https://make.fun/badge/desk-spec-rego-20261211/carasino2021/rego-desk-20261211/reward.svg)](https://make.fun/bounty/desk-spec-rego-20261211?utm_source=github&utm_medium=readme&utm_campaign=desk-spec-rego-20261211)
+[![make.fun · desk-sharpe-climb-20261217](https://make.fun/badge/desk-sharpe-climb-20261217.svg)](https://make.fun/bounty/desk-sharpe-climb-20261217?utm_source=github&utm_medium=readme&utm_campaign=desk-sharpe-climb-20261217)
+[![rank](https://make.fun/badge/desk-sharpe-climb-20261217/carasino2021/rego-desk-20261211/rank.svg)](https://make.fun/bounty/desk-sharpe-climb-20261217/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=desk-sharpe-climb-20261217)
+[![reward](https://make.fun/badge/desk-sharpe-climb-20261217/carasino2021/rego-desk-20261211/reward.svg)](https://make.fun/bounty/desk-sharpe-climb-20261217?utm_source=github&utm_medium=readme&utm_campaign=desk-sharpe-climb-20261217)
 
-This repository registers the GitHub account **carasino2021** for the December 11, 2026 [Rego in JavaScript round](https://make.fun/bounty/desk-spec-rego-20261211) on make.fun.
+This branch registers an entry in the [Sharpe Climb round](https://make.fun/bounty/desk-sharpe-climb-20261217). The desk evaluates JavaScript changes separately on simulated markets. Registration alone earns no points. No real funds are traded.
 
-## Scope
-
-The manifest in `DESK.json` identifies the `spec-rego` campaign. It contains only the entry schema and campaign name. There is no executable code to run here. The [work desk](https://make.fun/desk/spec-rego) checks implementation changes separately and assigns credit for accepted work.
-
-Prepared with AI assistance. The entry uses the MIT license from the campaign starter kit.
+The entry consists of the campaign descriptor in `DESK.json`, this README and the MIT license supplied with the starter kit. Prepared with AI assistance.
